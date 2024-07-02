@@ -1,0 +1,3 @@
+- mounting printer storage to computer  
+- bookmarking printer storage in file manager  
+- setting up slicer to write gcode files automatically to Kobra 3  
