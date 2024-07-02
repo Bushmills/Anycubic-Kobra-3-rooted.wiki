@@ -25,6 +25,13 @@ I just noticed that ffmpeg is also installed on Kobra 3. Therefore it should be 
 
 ## getting rid of the installed test models ##  
 well, they can just be deleted from command line, or even through the local file manager.  
+The contents of the internal disk for storing print models is /useremain/app/gk/gcodes.  
+In there a directory, containing the demos.  
+It appears that, if deleted completely, the directory will be re-created on next boot, albeit empty.  
+As the directory resides on an ext4 volume, symlinking other locations, such as the mount point of thumbdrives, into this directory as well.  
+Printer specs say that only one USB slot is "supported", while the other slot serves as "backup". Two thumbdrives work fine, though: while there are no provisions to access the second drive from the user interface of the controller display, mounting and symlinking to accessible locations is quite possible.  
+Specs also say that firmware isn't guaranteed to work with thumbdrives > 8 GB. But as far it accepted all the thumbdrives I offered. Those were mostly of 64 GB capacity.  
+
 
 ## organize the models stored on printer in directories ##  
 no more single long list of models not related to each other.  
