@@ -23,4 +23,9 @@ Produced output files look like this example screenshot:
 
 I just noticed that ffmpeg is also installed on Kobra 3. Therefore it should be capable to convert the raw bitmap to an image of some format too. The path to the binary is /ac_lib/lib/third_bin/ffmpeg.
 
+## getting rid of the installed test models ##  
+well, they can just be deleted from command line, or even through the local file manager.  
+
+## organize the models stored on printer in directories ##  
+no more single long list of models not related to each other.  
 
