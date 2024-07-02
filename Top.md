@@ -1,3 +1,5 @@
+(As this repo has only been created short time ago, it has yet to be completed. Bear with missing or empty pages for now, this is still WIP)
+
 [[Gaining access to the printer]]
 
 [[setting up sshd]]
