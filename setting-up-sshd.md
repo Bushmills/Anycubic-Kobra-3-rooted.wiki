@@ -1,0 +1,3 @@
+As the firmware, along with configuration directories, is mostly contained in a squashfs file, nothing in there can be modified. Luckily can an opensshd binary be found outside of the squashfs. It is unconfigured, but provides a script to s et it up.
+
+The generated configuration needs minor customizing. Most important change is the location where public ssh key for password-free authentication is located.
