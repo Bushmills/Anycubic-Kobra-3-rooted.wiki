@@ -15,3 +15,6 @@ The screenshots shown on these pages were made using the same remote access, by 
 `ffmpeg -y -display_rotation 90 -pix_fmt rgb32 -s $dim -i "$in" "$out" && rm "$in"`  
 
 If already mounted, the frame buffer contents file can processed directly by the conversion, rather than copied first.
+Produced output files look like this example screenshot:
+
+![screenshot](https://github.com/Bushmills/Anycubic-Kobra-3-rooted/assets/1392204/982be999-46b6-4eca-ae72-9f7663ad8895)
