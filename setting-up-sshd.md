@@ -12,8 +12,17 @@ it takes a while for all requirements to be generated. In /ac_lib/lib/openssh/et
 
 the file  sshd_config in there needs customisation. Open it in an editor. Provided as editor is the busybox interpretation of vi. If you don't feel comfortable with vi, transfer the file, using adb, to your host computer, edit it there, then transfer it back.
 
-In that file, change the line starting with AuthorizedKeysFile, whihc currently says `.ssh/authorized_keys` to a writable  absolute location, i.e. a location starting with /
+In that file, change the line 
 
-That location could be on your thumbdrive, or alternatively the same directory your're currently in, editing the sshd_config file. In that case would the line read:  
+`AuthorizedKeysFile       .ssh/authorized_keys`  
+
+to point to a writable absolute location. That location could be on your thumbdrive, or alternatively the same directory you're currently in. In that case would the line read:  
 
 `AuthorizedKeysFile      /ac_lib/lib/openssh/etc/authorized_keys`  
+
+TODO:
+- copy public key(s) to authorized_keys file   
+- set permissions of authorized_keys file   
+- restart sshd  
+
+
