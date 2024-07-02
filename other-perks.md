@@ -1,3 +1,5 @@
+# remotely saving screenshots of printer controller display #
+
 The screenshots shown on these pages were made using the same remote access, by running a small shell script remotely:
 
 `#!/bin/bash`  
@@ -20,3 +22,5 @@ Produced output files look like this example screenshot:
 ![screenshot](https://github.com/Bushmills/Anycubic-Kobra-3-rooted/assets/1392204/982be999-46b6-4eca-ae72-9f7663ad8895)
 
 I just noticed that ffmpeg is also installed on Kobra 3. Therefore it should be capable to convert the raw bitmap to an image of some format too. The path to the binary is /ac_lib/lib/third_bin/ffmpeg.
+
+
