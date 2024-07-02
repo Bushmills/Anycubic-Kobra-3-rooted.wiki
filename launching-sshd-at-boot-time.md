@@ -8,6 +8,7 @@ No lsblk executable exists, but a blkid does. Regrettably does this only appear 
 
 This currently looks like this, as addition to the end of /userdata/app/gk/start.sh:
 
+`` 
 > # 2024jul1 ls custom
 > mp="/mnt/udisk"
 >
@@ -21,3 +22,4 @@ This currently looks like this, as addition to the end of /userdata/app/gk/start
 >       ./userinit.sh
 >    fi
 > fi
+``
