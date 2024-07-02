@@ -1,4 +1,4 @@
-# remotely saving screenshots of printer controller display #
+## remotely saving screenshots of printer controller display ##
 
 The screenshots shown on these pages were made using the same remote access, by running a small shell script remotely:
 
