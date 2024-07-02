@@ -10,6 +10,6 @@ The screenshots shown on these pages were made using the same remote access, by 
 `in="$name.raw"`  
 `out="$name.png"`  
 
-`ssh root@k3   cp /dev/fb0 "/userdata/$in"`  
-`scp "root@k3:/userdata/$in" .`  
-`ffmpeg -y -display_rotation 90 -pix_fmt rgb32 -s $dim -i "$in" "$out" && rm "$in"`  
+`ssh root@k3   cp /dev/fb0 "/userdata/$in"  
+scp "root@k3:/userdata/$in" .  
+ffmpeg -y -display_rotation 90 -pix_fmt rgb32 -s $dim -i "$in" "$out" && rm "$in"`  
