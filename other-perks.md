@@ -24,15 +24,16 @@ Produced output files look like this example screenshot:
 I just noticed that ffmpeg is also installed on Kobra 3. Therefore it should be capable to convert the raw bitmap to an image of some format too. The path to the binary is /ac_lib/lib/third_bin/ffmpeg.
 
 ## getting rid of the installed test models ##  
-well, they can just be deleted from command line, or even through the local file manager.  
-The contents of the internal disk for storing print models is /useremain/app/gk/gcodes.  
-In there a directory, containing the demos.  
-It appears that, if deleted completely, the directory will be re-created on next boot, albeit empty.  
-As the directory resides on an ext4 volume, symlinking other locations, such as the mount point of thumbdrives, into this directory as well.  
-Printer specs say that only one USB slot is "supported", while the other slot serves as "backup". Two thumbdrives work fine, though: while there are no provisions to access the second drive from the user interface of the controller display, mounting and symlinking to accessible locations is quite possible.  
-Specs also say that firmware isn't guaranteed to work with thumbdrives > 8 GB. But as far it accepted all the thumbdrives I offered. Those were mostly of 64 GB capacity.  
+Who wants a multicolour 2D shark shaped bottle opener anyway.  
+Well, they can just be moved or deleted from command line, or through the file manager running on computer.   
+The contents of the internal disk for storing print models is /useremain/app/gk/gcodes. A subdirectory holds  
+those test and demo files.  
+It appears that, if the directory is completely removed, it will be re-created on next boot, albeit empty.  
+As the directory resides on an ext4 volume, symlinking to other locations, such as the mount point of thumb drives, is possible.
+Printer specs say that only one USB slot is "supported", while the other slot serves as "backup". Connecting two thumb drives at the same time works fine, but user interface of firmware has no provisions to access the second drive from the controller display. Still, mounting and symlinking the second thumb drive to accessible locations is quite possible.  
+Specs say that firmware isn't guaranteed to work with thumb drives > 8 GB. But as far it accepted all the thumb drives I offered. Those were mostly of 64 GB capacity.  
 
 
 ## organize the models stored on printer in directories ##  
-no more single long list of models not related to each other.  
+no more single long list of models not related to each other, as those can now be grouped in subdirectories.  
 
