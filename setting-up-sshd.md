@@ -10,7 +10,7 @@ First, a default configuration is generated, along with host keys:
 
 It takes a while for all requirements to be generated. In /ac_lib/lib/openssh/etc can the results be found.
 
-the file  sshd_config in there needs customization. Open it in an editor. Provided as editor is the busybox interpretation of vi. If you don't feel comfortable with vi, transfer the file, using adb, to your host computer, edit it there, then transfer it back.
+the file  sshd_config in there needs customization. Open it in an editor. Provided as editor is the busybox interpretation of vi. If you don't feel comfortable with vi, transfer the file, using adb, to your host computer, edit it there, then transfer it back.  
 `vi etc/sshd_config`  
 
 In that file, change the line 
