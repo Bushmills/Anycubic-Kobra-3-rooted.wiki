@@ -8,7 +8,9 @@
 
 [[connecting local computer to Kobra 3]]
 
-[[other perks]]
+[[other perks]]  
+
+[[Anycubic support "support"]]  
 
 ----
 
