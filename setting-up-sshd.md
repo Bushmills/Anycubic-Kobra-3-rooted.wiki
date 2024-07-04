@@ -16,7 +16,7 @@ the file  sshd_config in there needs customization. Open it in an editor. Provid
 In that file, change the line  
 `AuthorizedKeysFile       .ssh/authorized_keys`  
 by moving the cursor to the line and pressing the "i" key (allowing editing).  
-Let it point to a file with an writable absolute location. That location could be on your thumb drive, or alternatively the same directory you're currently in. In that case should that line be changed to:  
+Let it point to a file with an writable absolute location. That location could be on your thumb drive, or alternatively the ssh configuration directory. In that case should that line be changed to:  
 `AuthorizedKeysFile      /ac_lib/lib/openssh/etc/authorized_keys`  
 
 Save the file  (Esc-wq <Enter>)  
