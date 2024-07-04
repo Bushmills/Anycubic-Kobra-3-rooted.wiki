@@ -21,7 +21,7 @@ Let it point to a file with an writable absolute location. That location could b
 
 Save the file  (Esc-wq <Enter>)  
 
-Assuming that you have already created an ssh key pair in the past (login attempt to Kobra 3 using ed25519 keys wasn't sucessful, but rsa keys are ok), copy the public key to the file authorized_keys on Kobra 3. This command is executed on your computer, not on Kobra 3:
+Assuming that you have already created an ssh key pair in the past (login attempt to Kobra 3 using ed25519 keys wasn't sucessful, but rsa keys are ok), copy the public key to the file authorized_keys on Kobra 3. This command is executed on your computer, not on Kobra 3:  
 `adb push id_rsa.pub /ac_lib/lib/openssh/etc/authorized_keys`
 
 set permissions of that file (executing on Kobra 3 again, still in directory /ac_lib/lib/openssh):
