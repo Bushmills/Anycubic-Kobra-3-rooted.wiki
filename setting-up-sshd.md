@@ -13,7 +13,7 @@ It takes a while for all requirements to be generated. In /ac_lib/lib/openssh/et
 the file  sshd_config in there needs customization. Open it in an editor. Provided as editor is the busybox interpretation of vi. If you don't feel comfortable with vi, transfer the file, using adb, to your host computer, edit it there, then transfer it back.  
 `vi etc/sshd_config`  
 
-In that file, change the line 
+In that file, change the line  
 `AuthorizedKeysFile       .ssh/authorized_keys`  
 
 to point to a writable absolute location. That location could be on your thumb drive, or alternatively the same directory you're currently in. In that case should that line be changed to:  
