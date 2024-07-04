@@ -10,7 +10,14 @@ First, a default configuration is generated, along with host keys:
 
 It takes a while for all requirements to be generated. In /ac_lib/lib/openssh/etc can the results be found.
 
-the file  sshd_config in there needs customization. Open it in an editor. Provided as editor is the busybox interpretation of vi. If you don't feel comfortable with vi, transfer the file, using adb, to your host computer, edit it there, then transfer it back.  
+terminate the still running instance of sshd:  
+`read pid < /var/run/sshd.pid`  
+`kill $pid` 
+
+Alternatively, restart your printer, or just its software, by executing  
+`ŕeboot`   (after which you will have to shell to the printer again, and change to the openssh directory again)
+
+The file sshd_config in the etc directory needs customization. Open it in an editor. Provided as editor is the busybox interpretation of vi. If you don't feel comfortable with vi, transfer the file, using adb, to your host computer, edit it there, then transfer it back.  
 `vi etc/sshd_config`  
 
 In that file, change the line  
@@ -27,15 +34,8 @@ Assuming that you have already created an ssh key pair in the past (login attemp
 set permissions of that file (executing on Kobra 3 again, still in directory /ac_lib/lib/openssh):
 `chmod 600 etc/authorized_keys`
 
-terminate the still running instance of sshd:  
-`read pid < /var/run/sshd.pid`  
-`kill $pid` 
+restart opensshd wit the new configuration:  
+`./sshd_start` 
 
-Alternatively, restart your printer, or just its software, by executing  
-`ŕeboot`   (after which you will have to shell to the printer again)
-
-restart opensshd:  
-`/ac_lib/lib/openssh/sshd_start` 
-
-You should now be able to shell to the printer, using ssh:
+You should now be able to shell to the printer from your computer, using ssh:
 `ssh kobra3'
