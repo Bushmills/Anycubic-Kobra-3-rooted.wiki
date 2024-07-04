@@ -4,25 +4,41 @@ The generated configuration needs minor customizing. Most important change is th
 
 Location of opensshd is in /ac_lib/lib/openssh.
 
-First, a default configuration is generated, along with host keys:
+First, a default configuration is generated, along with host keys:  
 
+`cd /ac_lib/lib/openssh` 
 `./sshd_start`
 
-it takes a while for all requirements to be generated. In /ac_lib/lib/openssh/etc can the results be found.
+Tt takes a while for all requirements to be generated. In /ac_lib/lib/openssh/etc can the results be found.
 
-the file  sshd_config in there needs customisation. Open it in an editor. Provided as editor is the busybox interpretation of vi. If you don't feel comfortable with vi, transfer the file, using adb, to your host computer, edit it there, then transfer it back.
+the file  sshd_config in there needs customization. Open it in an editor. Provided as editor is the busybox interpretation of vi. If you don't feel comfortable with vi, transfer the file, using adb, to your host computer, edit it there, then transfer it back.
+
+`vi etc/sshd_config`  
 
 In that file, change the line 
 
 `AuthorizedKeysFile       .ssh/authorized_keys`  
 
-to point to a writable absolute location. That location could be on your thumbdrive, or alternatively the same directory you're currently in. In that case would the line read:  
+to point to a writable absolute location. That location could be on your thumb drive, or alternatively the same directory you're currently in. In that case should that line be changed to:  
 
 `AuthorizedKeysFile      /ac_lib/lib/openssh/etc/authorized_keys`  
 
-TODO:
-- copy public key(s) to authorized_keys file   
-- set permissions of authorized_keys file   
-- restart sshd  
+Save the file  (Esc-wq <Enter>)  
 
+Assuming that you have already created an ssh key pair in the past (login attempt to Kobra 3 using ed25519 keys wasn't sucessful, but rsa keys are ok), copy the public key to the file authorized_keys on Kobra 3. This command is executed on your computer, not on Kobra 3:
 
+`adb push id_rsa.pub /ac_lib/lib/openssh/etc/authorized_keys`
+
+set permissions of that file (executing on Kobra 3 again, still in directory /ac_lib/lib/openssh):
+
+`chmod 600 etc/authorized_keys`
+
+terminate the still running instance of sshd:  
+`read pid < /var/run/sshd.pid`  
+`kill $pid` 
+
+Alternatively, restart your printer, or just its software, by executing  
+`ŕeboot`   (after which you will have to shell to the printer again)
+
+You should now be able to shell to the printer, using ssh:
+`ssh kobra3'
