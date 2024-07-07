@@ -29,7 +29,7 @@ Contents of `userinit.sh` are:
 `#! ???     #  sorry, incomplete now.`  
 `# I forgot what path to use for the hashbang, will have to supply later`  
 `# it ought to be identical to the first line of /userdata/app/gk/start.sh`  
-`/ac_lib/lib/openssh ./sshd_start`  
+`/ac_lib/lib/openssh/sshd_start`  
 
 Set execute permission of userinit.sh (You'll probably want to do that already when creating and writing userinit.sh to thumb drive):  
 `chmod +x userinit.sh`
