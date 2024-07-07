@@ -23,7 +23,7 @@ This currently looks like this, as addition to the end of /userdata/app/gk/start
 `fi`  
 
 
-The file `userinit.sh` stored on my thumb drive in turn launches the ssh server on Kobra 3. This was chosen so I can prevent launch of ssh start by simply removing the thumb drive.
+The file `userinit.sh` stored on my thumb drive in turn launches the ssh server on Kobra 3. This was chosen so I can prevent launch of ssh start by simply removing the thumb drive. Additionally can I customize printer boot action right there in that file on thumb drive, rather than having to change printer resident launch scripts again.
 
 Contents of `userinit.sh` are:  
 `#! ???     #  sorry, incomplete now.`  
