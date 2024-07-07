@@ -12,7 +12,7 @@ This currently looks like this, as addition to the end of /userdata/app/gk/start
 `mp="/mnt/udisk"`  
   
 `# part="$(blkid | awk '/6d0bd8cd-05da-4596-b1ba-ae4a2b067871/ { print $1 }')"	# my thumbdrive present?`  
-`[ -b /dev/sda1 ] && part="/dev/sda1:"`  
+`[ -b /dev/sda1 ] && part="/dev/sda1:"   # current workaround for blkid ignoring ext4 volumes`   
   
 `if [ -n "$part" ]; then`  
 `   mount "${part%:}" "$mp"`  
@@ -21,3 +21,16 @@ This currently looks like this, as addition to the end of /userdata/app/gk/start
 `      ./userinit.sh`  
 `   fi`  
 `fi`  
+
+
+The file `userinit.sh` stored on my thumb drive in turn launches the ssh server on Kobra 3. This was chosen so I can prevent launch of ssh start by simply removing the thumb drive.
+
+Contents of `userinit.sh` are:  
+`#! ???     #  sorry, incomplete now.`  
+`# I forgot what path to use for the hashbang, will have to supply later`  
+`# it ought to be identical to the first line of `/userdata/app/gk/start.sh`  
+`/ac_lib/lib/openssh ./sshd_start`  
+
+Set execute permission of userinit.sh (You'll probably want to do that already when creating and writing userinit.sh to thumb drive):  
+`chmod +x userinit.sh`
+
