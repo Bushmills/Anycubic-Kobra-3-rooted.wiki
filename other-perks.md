@@ -5,10 +5,11 @@ The screenshots shown on these pages were made using the same remote access, by 
 `#!/bin/bash`  
 `# version:     0.0.1`  
 `# description: grab kobra 3 framebuffer, convert to png`  
-`# examples:`    
+`# examples:   k3screen           # let script choose file name`  
+`#             k3screen name      # specify file name`  
 
 `dim="480x272"`  
-`name="screenshot"`  
+`name="${1:-k3screen_$EPOCHSECONDS}"`  
 `in="$name.raw"`  
 `out="$name.png"`  
 
