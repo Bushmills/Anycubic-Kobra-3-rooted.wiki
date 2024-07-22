@@ -32,6 +32,7 @@ It appears that, if the directory is completely removed, it will be re-created o
 As the directory resides on an ext4 volume, symlinking to other locations, such as the mount point of thumb drives, is possible.
 Printer specs say that only one USB slot is "supported", while the other slot serves as "backup". Connecting two thumb drives at the same time works fine, but user interface of firmware has no provisions to access the second drive from the controller display. Still, mounting and symlinking the second thumb drive to accessible locations is quite possible.  
 Specs say that firmware isn't guaranteed to work with thumb drives > 8 GB. But as far it accepted all the thumb drives I offered. Those were mostly of 64 GB capacity.  
+An old 128 GB S-ATA SSD on an USB-to-SATA adapter, connected to one of the USB ports, also worked fine.  
 
 
 ## organize the models stored on printer in directories ##  
