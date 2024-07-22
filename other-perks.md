@@ -3,7 +3,7 @@
 The screenshots shown on these pages were made using the same remote access, by running a small shell script remotely:
 
 `#!/bin/bash`  
-`# version:     0.0.1`  
+`# version:     0.0.2`  
 `# description: grab kobra 3 framebuffer, convert to png`  
 `# examples:   k3screen           # let script choose file name`  
 `#             k3screen name      # specify file name`  
