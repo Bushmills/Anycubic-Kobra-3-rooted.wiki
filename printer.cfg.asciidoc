@@ -1,3 +1,5 @@
+a very klipperish looking config file, taken from the printer. Typos aren't mine, such as naming of section [printer_marco] - Whether this impedes operation I can't currently tell.
+
 ----
 [virtual_sdcard]
 enable_continue_print: 1 #默认开启断电续打功能
