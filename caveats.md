@@ -5,3 +5,5 @@ I'm currently waiting for the announced firmware update which will supposedly al
 ----  
 Current app version 1.4.6 from Play store (2024jul23) seems faulty - It terminates right after launch attempt on three different phones on which I tried it. Version 1.4.5, restored from backup, starts again. "Support" has been advised of the problem.
 
+----
+
